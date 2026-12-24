@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:55:59.747Z",
+  "generatedAt": "2026-12-24T00:16:21.731Z",
   "scope": "Data already published on Zephyre Systems public Uptime Kuma status pages.",
   "pages": [
     {
@@ -19,9 +19,9 @@
               "name": "Zephyre Systems - homepage",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:17.393",
+              "checkedAt": "2026-12-24 00:16:17.482",
               "message": null,
-              "pingMs": 152,
+              "pingMs": 115,
               "uptime24h": 1
             },
             {
@@ -29,9 +29,9 @@
               "name": "Zephyre Support - public portal",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:50.089",
+              "checkedAt": "2026-12-24 00:15:50.167",
               "message": null,
-              "pingMs": 141,
+              "pingMs": 128,
               "uptime24h": 1
             }
           ]
@@ -55,9 +55,9 @@
               "name": "Lust Dashboard - React public health",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:47.577",
+              "checkedAt": "2026-12-24 00:15:47.740",
               "message": null,
-              "pingMs": 113,
+              "pingMs": 102,
               "uptime24h": 1
             },
             {
@@ -65,9 +65,9 @@
               "name": "Lush Labyrinth - public",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:46.424",
+              "checkedAt": "2026-12-24 00:15:46.564",
               "message": null,
-              "pingMs": 135,
+              "pingMs": 170,
               "uptime24h": 1
             },
             {
@@ -75,9 +75,9 @@
               "name": "Lush/Lust VPS - Tailscale reachability",
               "type": "ping",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:16.482",
+              "checkedAt": "2026-12-24 00:16:16.549",
               "message": null,
-              "pingMs": 19.1,
+              "pingMs": 19.7,
               "uptime24h": 1
             },
             {
@@ -85,17 +85,17 @@
               "name": "Basilisk - application + Discord bot health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:38.492",
+              "checkedAt": "2026-12-24 00:16:13.643",
               "message": null,
               "pingMs": null,
-              "uptime24h": 0.6762948207171314
+              "uptime24h": 0.6743486973947895
             },
             {
               "id": 50,
               "name": "Lust React API - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.777",
+              "checkedAt": "2026-12-24 00:16:10.698",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -105,7 +105,7 @@
               "name": "Lust React Client - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.849",
+              "checkedAt": "2026-12-24 00:16:10.770",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -115,7 +115,7 @@
               "name": "Baby Lush Website - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.942",
+              "checkedAt": "2026-12-24 00:16:10.860",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -125,7 +125,7 @@
               "name": "Lush Labyrinth API - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.014",
+              "checkedAt": "2026-12-24 00:16:10.941",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -135,17 +135,17 @@
               "name": "Lush Event Ops API - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.089",
+              "checkedAt": "2026-12-24 00:16:11.024",
               "message": null,
               "pingMs": null,
-              "uptime24h": 0.9996378123868164
+              "uptime24h": 1
             },
             {
               "id": 55,
               "name": "Lush Event Ops Web - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.160",
+              "checkedAt": "2026-12-24 00:16:11.097",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -155,7 +155,7 @@
               "name": "LustBot - Discord service",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.278",
+              "checkedAt": "2026-12-24 00:16:11.216",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -165,7 +165,7 @@
               "name": "Lust ID - Discord service",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.394",
+              "checkedAt": "2026-12-24 00:16:11.341",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -175,17 +175,17 @@
               "name": "Lush Labyrinth - Discord service",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.506",
+              "checkedAt": "2026-12-24 00:16:11.454",
               "message": null,
               "pingMs": null,
-              "uptime24h": 0.9996378123868164
+              "uptime24h": 1
             },
             {
               "id": 59,
               "name": "Lush Event Ops - Discord service",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.620",
+              "checkedAt": "2026-12-24 00:16:11.562",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -195,17 +195,17 @@
               "name": "Lush Labyrinth - retention worker",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.732",
+              "checkedAt": "2026-12-24 00:16:11.676",
               "message": null,
               "pingMs": null,
-              "uptime24h": 0.9996378123868164
+              "uptime24h": 1
             },
             {
               "id": 61,
               "name": "Lush Labyrinth - PostgreSQL",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.847",
+              "checkedAt": "2026-12-24 00:16:11.788",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -215,7 +215,7 @@
               "name": "Lush Labyrinth - Redis",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.961",
+              "checkedAt": "2026-12-24 00:16:11.894",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -225,7 +225,7 @@
               "name": "Lush Event Ops - PostgreSQL",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:36.071",
+              "checkedAt": "2026-12-24 00:16:12.002",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -235,7 +235,7 @@
               "name": "Lust - Cloudflare tunnel",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:36.183",
+              "checkedAt": "2026-12-24 00:16:12.118",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -245,7 +245,7 @@
               "name": "Lush - Cloudflare tunnel",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:36.301",
+              "checkedAt": "2026-12-24 00:16:12.238",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -255,7 +255,7 @@
               "name": "Baby Lush - Cloudflare tunnel",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:36.421",
+              "checkedAt": "2026-12-24 00:16:12.357",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -270,9 +270,9 @@
               "name": "Zephyre Systems - homepage",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:17.393",
+              "checkedAt": "2026-12-24 00:16:17.482",
               "message": null,
-              "pingMs": 152,
+              "pingMs": 115,
               "uptime24h": 1
             },
             {
@@ -280,9 +280,9 @@
               "name": "Zephyre Systems - www redirect",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:19.368",
+              "checkedAt": "2026-12-24 00:16:19.453",
               "message": null,
-              "pingMs": 264,
+              "pingMs": 266,
               "uptime24h": 1
             },
             {
@@ -290,9 +290,9 @@
               "name": "Zephyre Support - public portal",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:50.089",
+              "checkedAt": "2026-12-24 00:15:50.167",
               "message": null,
-              "pingMs": 141,
+              "pingMs": 128,
               "uptime24h": 1
             },
             {
@@ -300,9 +300,9 @@
               "name": "Zephyre Mail - public webmail",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:00.116",
+              "checkedAt": "2026-12-24 00:16:00.176",
               "message": null,
-              "pingMs": 222,
+              "pingMs": 161,
               "uptime24h": 1
             },
             {
@@ -310,9 +310,9 @@
               "name": "Zammad - Linode origin",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:47.660",
+              "checkedAt": "2026-12-24 00:15:47.838",
               "message": null,
-              "pingMs": 15,
+              "pingMs": 17,
               "uptime24h": 1
             },
             {
@@ -320,9 +320,9 @@
               "name": "ChefZS - LAN web service",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:47.778",
+              "checkedAt": "2026-12-24 00:15:47.936",
               "message": null,
-              "pingMs": 125,
+              "pingMs": 126,
               "uptime24h": 1
             },
             {
@@ -330,7 +330,7 @@
               "name": "CT 104 ChefZS - expected running",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.030",
+              "checkedAt": "2026-12-24 00:15:59.064",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -340,7 +340,7 @@
               "name": "CT 118 Zephyre Discord monitor - expected running",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:50.340",
+              "checkedAt": "2026-12-24 00:16:19.905",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -355,9 +355,9 @@
               "name": "Immich API",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:51.308",
+              "checkedAt": "2026-12-24 00:15:51.402",
               "message": null,
-              "pingMs": 57,
+              "pingMs": 58,
               "uptime24h": 1
             },
             {
@@ -365,9 +365,9 @@
               "name": "Proxmox Datacenter Manager - API",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.148",
+              "checkedAt": "2026-12-24 00:15:33.350",
               "message": null,
-              "pingMs": 3099,
+              "pingMs": 3100,
               "uptime24h": 1
             },
             {
@@ -375,9 +375,9 @@
               "name": "MeshCentral - LAN",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:53.492",
+              "checkedAt": "2026-12-24 00:15:53.597",
               "message": null,
-              "pingMs": 173,
+              "pingMs": 167,
               "uptime24h": 1
             },
             {
@@ -385,9 +385,9 @@
               "name": "proxmox1 - Proxmox API",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.261",
+              "checkedAt": "2026-12-24 00:15:33.451",
               "message": null,
-              "pingMs": 3079,
+              "pingMs": 3106,
               "uptime24h": 1
             },
             {
@@ -395,9 +395,9 @@
               "name": "proxmox2 - Proxmox API",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.202",
+              "checkedAt": "2026-12-24 00:15:33.386",
               "message": null,
-              "pingMs": 3088,
+              "pingMs": 3104,
               "uptime24h": 1
             },
             {
@@ -405,7 +405,7 @@
               "name": "proxmox3 - Proxmox API",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.235",
+              "checkedAt": "2026-12-24 00:15:33.386",
               "message": null,
               "pingMs": 3098,
               "uptime24h": 1
@@ -415,9 +415,9 @@
               "name": "proxmox4 - Proxmox API",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.145",
+              "checkedAt": "2026-12-24 00:15:33.335",
               "message": null,
-              "pingMs": 3094,
+              "pingMs": 3102,
               "uptime24h": 1
             },
             {
@@ -425,9 +425,9 @@
               "name": "ZS-MeshBox - Proxmox API",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.213",
+              "checkedAt": "2026-12-24 00:15:33.401",
               "message": null,
-              "pingMs": 3088,
+              "pingMs": 3109,
               "uptime24h": 1
             },
             {
@@ -435,7 +435,7 @@
               "name": "proxmox1 - node state",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:32.670",
+              "checkedAt": "2026-12-24 00:16:03.302",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -445,7 +445,7 @@
               "name": "proxmox2 - node state",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.248",
+              "checkedAt": "2026-12-24 00:15:58.223",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -455,7 +455,7 @@
               "name": "proxmox3 - node state",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:31.474",
+              "checkedAt": "2026-12-24 00:16:16.359",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -465,7 +465,7 @@
               "name": "proxmox4 - node state",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:32.209",
+              "checkedAt": "2026-12-24 00:16:17.180",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -475,7 +475,7 @@
               "name": "ZS-MeshBox - node state",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:47.927",
+              "checkedAt": "2026-12-24 00:16:17.678",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -485,7 +485,7 @@
               "name": "CT 100 Uptime Kuma - expected running",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:32.542",
+              "checkedAt": "2026-12-24 00:16:17.436",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -495,7 +495,7 @@
               "name": "VM 102 Portainer - expected running",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.580",
+              "checkedAt": "2026-12-24 00:16:18.479",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -505,7 +505,7 @@
               "name": "VM 114 Immich Main - expected running",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.334",
+              "checkedAt": "2026-12-24 00:16:03.952",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -515,7 +515,7 @@
               "name": "VM 117 ZS-PDM - expected running",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:33.994",
+              "checkedAt": "2026-12-24 00:16:04.605",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -525,7 +525,7 @@
               "name": "CT 113 MeshCentral - expected running",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:49.190",
+              "checkedAt": "2026-12-24 00:16:18.790",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -535,9 +535,9 @@
               "name": "Home WAN - LAN gateway",
               "type": "ping",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:44.394",
+              "checkedAt": "2026-12-24 00:16:14.612",
               "message": null,
-              "pingMs": 23.9,
+              "pingMs": 20.2,
               "uptime24h": 1
             },
             {
@@ -545,9 +545,9 @@
               "name": "Home WAN - Cloudflare ICMP",
               "type": "ping",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:44.916",
+              "checkedAt": "2026-12-24 00:16:15.115",
               "message": null,
-              "pingMs": 0.782,
+              "pingMs": 0.804,
               "uptime24h": 1
             },
             {
@@ -555,9 +555,9 @@
               "name": "Home WAN - Google ICMP",
               "type": "ping",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:46.424",
+              "checkedAt": "2026-12-24 00:16:16.663",
               "message": null,
-              "pingMs": 0.811,
+              "pingMs": 0.703,
               "uptime24h": 1
             }
           ]
@@ -570,7 +570,7 @@
               "name": "VM 107 Amp-Service - on-demand / optional",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.818",
+              "checkedAt": "2026-12-24 00:15:59.838",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -596,9 +596,9 @@
               "name": "Lust Dashboard - React public health",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:47.577",
+              "checkedAt": "2026-12-24 00:15:47.740",
               "message": null,
-              "pingMs": 113,
+              "pingMs": 102,
               "uptime24h": 1
             },
             {
@@ -606,7 +606,7 @@
               "name": "Lust React API - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.777",
+              "checkedAt": "2026-12-24 00:16:10.698",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -616,7 +616,7 @@
               "name": "Lust React Client - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.849",
+              "checkedAt": "2026-12-24 00:16:10.770",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -626,7 +626,7 @@
               "name": "LustBot - Discord service",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.278",
+              "checkedAt": "2026-12-24 00:16:11.216",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -636,7 +636,7 @@
               "name": "Lust ID - Discord service",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.394",
+              "checkedAt": "2026-12-24 00:16:11.341",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -646,7 +646,7 @@
               "name": "Lust - Cloudflare tunnel",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:36.183",
+              "checkedAt": "2026-12-24 00:16:12.118",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -656,7 +656,7 @@
               "name": "Laced off-host backup freshness",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.969",
+              "checkedAt": "2026-12-24 00:16:10.915",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -671,7 +671,7 @@
               "name": "Lush off-host backup freshness",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.876",
+              "checkedAt": "2026-12-24 00:16:10.807",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -681,9 +681,9 @@
               "name": "Lush Labyrinth - public",
               "type": "http",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:46.424",
+              "checkedAt": "2026-12-24 00:15:46.564",
               "message": null,
-              "pingMs": 135,
+              "pingMs": 170,
               "uptime24h": 1
             },
             {
@@ -691,7 +691,7 @@
               "name": "Baby Lush Website - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:34.942",
+              "checkedAt": "2026-12-24 00:16:10.860",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -701,7 +701,7 @@
               "name": "Lush Labyrinth API - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.014",
+              "checkedAt": "2026-12-24 00:16:10.941",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -711,17 +711,17 @@
               "name": "Lush Event Ops API - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.089",
+              "checkedAt": "2026-12-24 00:16:11.024",
               "message": null,
               "pingMs": null,
-              "uptime24h": 0.9996378123868164
+              "uptime24h": 1
             },
             {
               "id": 55,
               "name": "Lush Event Ops Web - local health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.160",
+              "checkedAt": "2026-12-24 00:16:11.097",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -731,17 +731,17 @@
               "name": "Lush Labyrinth - Discord service",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.506",
+              "checkedAt": "2026-12-24 00:16:11.454",
               "message": null,
               "pingMs": null,
-              "uptime24h": 0.9996378123868164
+              "uptime24h": 1
             },
             {
               "id": 59,
               "name": "Lush Event Ops - Discord service",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.620",
+              "checkedAt": "2026-12-24 00:16:11.562",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -751,17 +751,17 @@
               "name": "Lush Labyrinth - retention worker",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.732",
+              "checkedAt": "2026-12-24 00:16:11.676",
               "message": null,
               "pingMs": null,
-              "uptime24h": 0.9996378123868164
+              "uptime24h": 1
             },
             {
               "id": 61,
               "name": "Lush Labyrinth - PostgreSQL",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.847",
+              "checkedAt": "2026-12-24 00:16:11.788",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -771,7 +771,7 @@
               "name": "Lush Labyrinth - Redis",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:35.961",
+              "checkedAt": "2026-12-24 00:16:11.894",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -781,7 +781,7 @@
               "name": "Lush Event Ops - PostgreSQL",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:36.071",
+              "checkedAt": "2026-12-24 00:16:12.002",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -791,7 +791,7 @@
               "name": "Lush - Cloudflare tunnel",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:36.301",
+              "checkedAt": "2026-12-24 00:16:12.238",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -801,7 +801,7 @@
               "name": "Baby Lush - Cloudflare tunnel",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:36.421",
+              "checkedAt": "2026-12-24 00:16:12.357",
               "message": null,
               "pingMs": null,
               "uptime24h": 1
@@ -816,9 +816,9 @@
               "name": "Lush/Lust VPS - Tailscale reachability",
               "type": "ping",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:16.482",
+              "checkedAt": "2026-12-24 00:16:16.549",
               "message": null,
-              "pingMs": 19.1,
+              "pingMs": 19.7,
               "uptime24h": 1
             },
             {
@@ -826,10 +826,10 @@
               "name": "Basilisk - application + Discord bot health",
               "type": "push",
               "status": "up",
-              "checkedAt": "2026-12-23 19:55:38.492",
+              "checkedAt": "2026-12-24 00:16:13.643",
               "message": null,
               "pingMs": null,
-              "uptime24h": 0.6762948207171314
+              "uptime24h": 0.6743486973947895
             }
           ]
         }
