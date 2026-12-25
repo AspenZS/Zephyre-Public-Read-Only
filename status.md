@@ -1,6 +1,6 @@
 # Zephyre Systems public status
 
-Generated: 2026-12-25T19:47:44.637Z
+Generated: 2026-12-25T23:56:44.561Z
 
 Scope: Data already published on Zephyre Systems public Uptime Kuma status pages.
 
@@ -12,8 +12,8 @@ Current availability of the Zephyre Systems website and support portal.
 
 ### Public Services
 
-- **Zephyre Systems - homepage** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:18.776; ping=77ms
-- **Zephyre Support - public portal** — state=up; uptime24h=100.00%; checked=2026-12-25 19:46:52.395; ping=76ms
+- **Zephyre Systems - homepage** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:18.891; ping=60ms
+- **Zephyre Support - public portal** — state=up; uptime24h=100.00%; checked=2026-12-25 23:55:52.700; ping=120ms
 
 ## Zephyre Infrastructure Status
 
@@ -23,62 +23,62 @@ Live service and infrastructure health maintained by Project Restore Kuma.
 
 ### production
 
-- **Lust Dashboard - React public health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:46:49.080; ping=130ms
-- **Lush Labyrinth - public** — state=up; uptime24h=100.00%; checked=2026-12-25 19:46:48.278; ping=140ms
-- **Lush/Lust VPS - Tailscale reachability** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:17.516; ping=18.8ms
-- **Basilisk - application + Discord bot health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:39.459
-- **Lust React API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:20.791
-- **Lust React Client - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:20.861
-- **Baby Lush Website - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:20.951
-- **Lush Labyrinth API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.021
-- **Lush Event Ops API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.096
-- **Lush Event Ops Web - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.164
-- **LustBot - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.273
-- **Lust ID - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.383
-- **Lush Labyrinth - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.500
-- **Lush Event Ops - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.627
-- **Lush Labyrinth - retention worker** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.747
-- **Lush Labyrinth - PostgreSQL** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.857
-- **Lush Labyrinth - Redis** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.967
-- **Lush Event Ops - PostgreSQL** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:22.075
-- **Lust - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:22.195
-- **Lush - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:22.306
-- **Baby Lush - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:22.428
+- **Lust Dashboard - React public health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:55:49.168; ping=76ms
+- **Lush Labyrinth - public** — state=up; uptime24h=100.00%; checked=2026-12-25 23:55:48.435; ping=133ms
+- **Lush/Lust VPS - Tailscale reachability** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:17.613; ping=18.9ms
+- **Basilisk - application + Discord bot health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:32.191
+- **Lust React API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.048
+- **Lust React Client - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.178
+- **Baby Lush Website - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.261
+- **Lush Labyrinth API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.333
+- **Lush Event Ops API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.416
+- **Lush Event Ops Web - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.489
+- **LustBot - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.616
+- **Lust ID - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.733
+- **Lush Labyrinth - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.857
+- **Lush Event Ops - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.973
+- **Lush Labyrinth - retention worker** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.086
+- **Lush Labyrinth - PostgreSQL** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.205
+- **Lush Labyrinth - Redis** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.316
+- **Lush Event Ops - PostgreSQL** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.435
+- **Lust - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.544
+- **Lush - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.654
+- **Baby Lush - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.762
 
 ### Zephyre
 
-- **Zephyre Systems - homepage** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:18.776; ping=77ms
-- **Zephyre Systems - www redirect** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:20.250; ping=116ms
-- **Zephyre Support - public portal** — state=up; uptime24h=100.00%; checked=2026-12-25 19:46:52.395; ping=76ms
-- **Zephyre Mail - public webmail** — state=up; uptime24h=99.63%; checked=2026-12-25 19:47:01.345; ping=136ms
-- **Zammad - Linode origin** — state=up; uptime24h=100.00%; checked=2026-12-25 19:46:49.117; ping=17ms
-- **CT 118 Zephyre Discord monitor - expected running** — state=up; uptime24h=99.38%; checked=2026-12-25 19:47:28.858
+- **Zephyre Systems - homepage** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:18.891; ping=60ms
+- **Zephyre Systems - www redirect** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:20.313; ping=84ms
+- **Zephyre Support - public portal** — state=up; uptime24h=100.00%; checked=2026-12-25 23:55:52.700; ping=120ms
+- **Zephyre Mail - public webmail** — state=up; uptime24h=99.63%; checked=2026-12-25 23:56:01.471; ping=139ms
+- **Zammad - Linode origin** — state=up; uptime24h=100.00%; checked=2026-12-25 23:55:49.242; ping=16ms
+- **CT 118 Zephyre Discord monitor - expected running** — state=up; uptime24h=99.38%; checked=2026-12-25 23:56:42.837
 
 ### Infrastructure
 
-- **Immich API** — state=up; uptime24h=100.00%; checked=2026-12-25 19:46:52.490; ping=44ms
-- **Proxmox Datacenter Manager - API** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:34.555; ping=3078ms
-- **MeshCentral - LAN** — state=up; uptime24h=95.04%; checked=2026-12-25 19:46:54.562; ping=156ms
-- **proxmox1 - Proxmox API** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:34.585; ping=3069ms
-- **proxmox3 - Proxmox API** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:34.519; ping=3085ms
-- **proxmox4 - Proxmox API** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:34.519; ping=3086ms
-- **ZS-MeshBox - Proxmox API** — state=up; uptime24h=95.12%; checked=2026-12-25 19:47:34.585; ping=3081ms
-- **proxmox1 - node state** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:30.803
-- **proxmox3 - node state** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:38.392
-- **proxmox4 - node state** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:20.329
-- **ZS-MeshBox - node state** — state=up; uptime24h=99.38%; checked=2026-12-25 19:47:26.224
-- **CT 100 Uptime Kuma - expected running** — state=up; uptime24h=99.96%; checked=2026-12-25 19:47:39.588
-- **VM 102 Portainer - expected running** — state=up; uptime24h=99.96%; checked=2026-12-25 19:47:41.134
-- **VM 114 Immich Main - expected running** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:31.623
-- **VM 117 ZS-PDM - expected running** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:32.263
-- **CT 113 MeshCentral - expected running** — state=up; uptime24h=99.38%; checked=2026-12-25 19:47:27.530
-- **Home WAN - LAN gateway** — state=up; uptime24h=95.13%; checked=2026-12-25 19:47:16.655; ping=19ms
-- **Home WAN - Cloudflare ICMP** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:17.287; ping=0.928ms
-- **Home WAN - Google ICMP** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:19.098; ping=0.712ms
+- **Immich API** — state=up; uptime24h=100.00%; checked=2026-12-25 23:55:52.756; ping=50ms
+- **Proxmox Datacenter Manager - API** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:34.633; ping=3080ms
+- **MeshCentral - LAN** — state=up; uptime24h=95.04%; checked=2026-12-25 23:55:54.648; ping=151ms
+- **proxmox1 - Proxmox API** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:34.650; ping=3075ms
+- **proxmox3 - Proxmox API** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:34.625; ping=3090ms
+- **proxmox4 - Proxmox API** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:34.625; ping=3087ms
+- **ZS-MeshBox - Proxmox API** — state=up; uptime24h=95.12%; checked=2026-12-25 23:56:34.670; ping=3081ms
+- **proxmox1 - node state** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:33.894
+- **proxmox3 - node state** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:23.423
+- **proxmox4 - node state** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:35.312
+- **ZS-MeshBox - node state** — state=up; uptime24h=99.38%; checked=2026-12-25 23:56:40.226
+- **CT 100 Uptime Kuma - expected running** — state=up; uptime24h=99.96%; checked=2026-12-25 23:56:24.678
+- **VM 102 Portainer - expected running** — state=up; uptime24h=99.96%; checked=2026-12-25 23:56:25.752
+- **VM 114 Immich Main - expected running** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:34.546
+- **VM 117 ZS-PDM - expected running** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:35.171
+- **CT 113 MeshCentral - expected running** — state=up; uptime24h=99.38%; checked=2026-12-25 23:56:41.565
+- **Home WAN - LAN gateway** — state=up; uptime24h=95.13%; checked=2026-12-25 23:56:16.830; ping=20.6ms
+- **Home WAN - Cloudflare ICMP** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:17.476; ping=0.811ms
+- **Home WAN - Google ICMP** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:19.262; ping=0.748ms
 
 ### Uncommon
 
-- **VM 107 Amp-Service - on-demand / optional** — state=up; uptime24h=99.96%; checked=2026-12-25 19:47:21.066
+- **VM 107 Amp-Service - on-demand / optional** — state=up; uptime24h=99.96%; checked=2026-12-25 23:56:36.041
 
 ## Lush & Lust Production Status
 
@@ -88,32 +88,32 @@ Current availability of Lush and Lust production services.
 
 ### Lust
 
-- **Lust Dashboard - React public health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:46:49.080; ping=130ms
-- **Lust React API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:20.791
-- **Lust React Client - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:20.861
-- **LustBot - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.273
-- **Lust ID - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.383
-- **Lust - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:22.195
-- **Laced off-host backup freshness** — state=up; uptime24h=94.97%; checked=2026-12-25 19:47:21.003
+- **Lust Dashboard - React public health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:55:49.168; ping=76ms
+- **Lust React API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.048
+- **Lust React Client - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.178
+- **LustBot - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.616
+- **Lust ID - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.733
+- **Lust - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.544
+- **Laced off-host backup freshness** — state=up; uptime24h=94.95%; checked=2026-12-25 23:56:39.376
 
 ### Lush
 
-- **Lush off-host backup freshness** — state=up; uptime24h=95.25%; checked=2026-12-25 19:47:20.967
-- **Lush Labyrinth - public** — state=up; uptime24h=100.00%; checked=2026-12-25 19:46:48.278; ping=140ms
-- **Baby Lush Website - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:20.951
-- **Lush Labyrinth API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.021
-- **Lush Event Ops API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.096
-- **Lush Event Ops Web - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.164
-- **Lush Labyrinth - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.500
-- **Lush Event Ops - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.627
-- **Lush Labyrinth - retention worker** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.747
-- **Lush Labyrinth - PostgreSQL** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.857
-- **Lush Labyrinth - Redis** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:21.967
-- **Lush Event Ops - PostgreSQL** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:22.075
-- **Lush - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:22.306
-- **Baby Lush - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:22.428
+- **Lush off-host backup freshness** — state=up; uptime24h=95.23%; checked=2026-12-25 23:56:39.337
+- **Lush Labyrinth - public** — state=up; uptime24h=100.00%; checked=2026-12-25 23:55:48.435; ping=133ms
+- **Baby Lush Website - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.261
+- **Lush Labyrinth API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.333
+- **Lush Event Ops API - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.416
+- **Lush Event Ops Web - local health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.489
+- **Lush Labyrinth - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.857
+- **Lush Event Ops - Discord service** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:39.973
+- **Lush Labyrinth - retention worker** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.086
+- **Lush Labyrinth - PostgreSQL** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.205
+- **Lush Labyrinth - Redis** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.316
+- **Lush Event Ops - PostgreSQL** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.435
+- **Lush - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.654
+- **Baby Lush - Cloudflare tunnel** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:40.762
 
 ### Shared Production
 
-- **Lush/Lust VPS - Tailscale reachability** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:17.516; ping=18.8ms
-- **Basilisk - application + Discord bot health** — state=up; uptime24h=100.00%; checked=2026-12-25 19:47:39.459
+- **Lush/Lust VPS - Tailscale reachability** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:17.613; ping=18.9ms
+- **Basilisk - application + Discord bot health** — state=up; uptime24h=100.00%; checked=2026-12-25 23:56:32.191
